@@ -39,6 +39,8 @@ Mais do que apresentar gráficos, o projeto demonstra como dados estruturados, r
 
 Dados → Qualidade → SQL → Modelagem → Indicadores → Insights
 
+> Os projetos utilizam dados públicos ou fictícios, adotados para fins de demonstração. Os números apresentados refletem essas bases e não representam resultados de nenhuma empresa em que atuei.
+
 ---
 
 ## Problema de Negócio
@@ -382,11 +384,12 @@ A iniciativa evidencia a importância da qualidade dos dados, da organização a
 ## Autor
 
 **Renato Leone**  
-Analista de Dados | Business Intelligence
+Analista de Dados e BI · IA aplicada a dados
 
+- **Portfólio:** [renatoleone.com.br](https://www.renatoleone.com.br) · [galeria deste projeto](https://www.renatoleone.com.br/olist-ecommerce-analytics-galeria-do-projeto)
+- **LinkedIn:** [linkedin.com/in/rrleone](https://www.linkedin.com/in/rrleone)
 - **GitHub:** [github.com/rrleone](https://github.com/rrleone)
-- **Portfólio:** [Renato Leone — Data Analytics & BI](https://sites.google.com/view/renatoleone/)
-- **Repositório:** [Olist_Ecommerce_Analytics](https://github.com/rrleone/Olist_Ecommerce_Analytics)
+- **E-mail:** [rleone@renatoleone.com.br](mailto:rleone@renatoleone.com.br)
 
 ---
 
@@ -396,6 +399,6 @@ Analista de Dados | Business Intelligence
 
 Dados · Qualidade · Análise · Insights · Decisões
 
-**RENATO LEONE | DATA ANALYTICS & BUSINESS INTELLIGENCE**
+**RENATO LEONE | ANALISTA DE DADOS E BI · IA APLICADA A DADOS**
 
 </div>
